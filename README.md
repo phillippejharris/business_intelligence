@@ -15,7 +15,7 @@ This repository holds my coursework and projects for ISA 401 with Professor Mega
 - **Git & GitHub** for version control
 
 ## Projects
-- [Final Project](https://app.powerbi.com/links/VSLOrwkhZX?ctid=4605e262-b447-4aaa-aea7-f70112a6dda8&pbi_source=linkShare&bookmarkGuid=2e874fce-5839-48ec-a1eb-05cce5239384) : Study and researched how players' speed, health, and game change over a career
+- [Final Project](https://app.powerbi.com/links/VSLOrwkhZX?ctid=4605e262-b447-4aaa-aea7-f70112a6dda8&pbi_source=linkShare&bookmarkGuid=2e874fce-5839-48ec-a1eb-05cce5239384) : Studied and researched how players' speed, health, and game change over a career
 
 ## Contact
 [LinkedIn](https://www.linkedin.com/in/jontaeharris/) · [Portfolio](https://github.com/phillippejharris/portfolio)
